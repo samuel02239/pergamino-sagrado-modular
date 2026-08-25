@@ -1,0 +1,20 @@
+/**
+ * css/chests.css — estilos exclusivos de cofres.html
+ */
+.synergy-note { background: var(--night-2); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 10px; font-size: 13px; }
+.synergy-note b { color: var(--gold-soft); font-family: var(--font-display); font-size: 12px; }
+.synergy-note.gold-tip { border-color: var(--gold); color: var(--ink-dim); }
+.synergy-note.gold-tip a { color: var(--gold-soft); }
+
+.pergamino-overlay { position: fixed; inset: 0; background: var(--night); z-index: 100; display: none; align-items: center; justify-content: center; flex-direction: column; text-align: center; padding: 30px; }
+.pergamino-overlay.active { display: flex; }
+.scroll-seal { width: 130px; height: 130px; border-radius: 50%; border: 2px solid var(--gold); display: flex; align-items: center; justify-content: center; font-size: 54px; background: radial-gradient(circle, var(--night-3), var(--night)); animation: pulse 1.4s ease-in-out infinite; cursor: pointer; }
+@keyframes pulse { 0%,100% { box-shadow: 0 0 0 rgba(212,175,55,0.4);} 50% { box-shadow: 0 0 40px rgba(212,175,55,0.5);} }
+.pergamino-overlay .tap-hint { margin-top: 18px; font-family: var(--font-display); font-size: 11px; letter-spacing: 2px; color: var(--ink-dim); text-transform: uppercase; }
+
+.reveal-rarity { font-family: var(--font-display-deco); font-size: 34px; color: var(--rarity-color, var(--gold)); opacity: 0; animation: reveal-in .6s ease forwards; text-shadow: 0 0 20px var(--rarity-color, var(--gold)); }
+.reveal-card { margin-top: 22px; opacity: 0; animation: reveal-in .6s ease .4s forwards; }
+@keyframes reveal-in { from { opacity:0; transform: scale(0.7) translateY(10px);} to { opacity:1; transform:none; } }
+.reveal-card .cd-art { width: 200px; height: 260px; border-radius: 16px; border: 2px solid var(--rarity-color, var(--gold)); margin: 0 auto; }
+.reveal-card .name { font-family: var(--font-display); color: var(--ink); margin-top: 10px; }
+.reveal-continue { margin-top: 24px; font-family: var(--font-display); font-size: 12px; letter-spacing: 1px; background: var(--gold); color: var(--night); border: none; padding: 10px 26px; border-radius: 24px; cursor: pointer; }
